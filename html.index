@@ -1,0 +1,1077 @@
+
+<section class="summary-wrap">
+  <header class="header">
+    <div class="title">
+      <h1>SUPER AUDIT</h1>
+      <div class="meta">Business Name: <strong>Apple Union Square</strong></div>
+    </div>
+
+    <!-- Empty Logo Placeholder (kept intentionally blank) -->
+    <div class="logo-box" aria-label="Website Logo"></div>
+  </header>
+
+  <div class="card summary-card">
+    <h2>Summary</h2>
+
+    <div class="summary-grid">
+      <!-- Overall Grade -->
+      <div class="overall">
+        <div class="overall-inner">
+          <span class="overall-label">Overall</span>
+          <span class="overall-grade">B</span>
+        </div>
+      </div>
+
+      <!-- Empty Screenshot Placeholder (kept intentionally blank) -->
+      <div class="shot-box" aria-label="Website Screenshot"></div>
+    </div>
+
+    <!-- Four chips, evenly sized -->
+    <div class="chips">
+      
+  <div class="chip">
+    <span class="label">Performance</span>
+    <span class="value">A</span>
+  </div>
+
+      
+  <div class="chip">
+    <span class="label">Authority</span>
+    <span class="value">A</span>
+  </div>
+
+      
+  <div class="chip">
+    <span class="label">Technical</span>
+    <span class="value">C</span>
+  </div>
+
+      
+  <div class="chip">
+    <span class="label">Local SEO</span>
+    <span class="value">B</span>
+  </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  :root{
+    --bg:#ffffff; --panel:#ffffff; --panel-2:#f8fafc; --text:#0f172a; --muted:#64748b;
+    --border:#e5e7eb; --accent:#0F9D58; --shadow:0 12px 24px rgba(15,23,42,.06);
+    --radius:16px;
+  }
+  /* Layout scaffold (kept local to this fragment) */
+  .summary-wrap{max-width:1200px;margin:0 auto;padding:20px;font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--text);background:var(--bg);}
+  .header{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;margin-bottom:18px}
+  .title h1{margin:0 0 6px 0;font-size:44px;letter-spacing:.5px;font-weight:900}
+  .title .meta{color:var(--muted)}
+  .logo-box{width:180px;height:92px;border:1.5px dashed #cbd5e1;border-radius:12px;background:linear-gradient(180deg,#fafcff,#f3f6fb)}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .summary-card h2{margin:0 0 16px 0;font-size:22px;letter-spacing:.3px}
+
+  /* Grid for overall + screenshot */
+  .summary-grid{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:24px;align-items:stretch;margin-bottom:18px}
+  .overall{border:3px solid var(--accent);border-radius:20px;background:linear-gradient(135deg,rgba(15,157,88,.08),rgba(52,168,83,.08));display:flex;align-items:center;justify-content:center;min-height:180px}
+  .overall-inner{display:flex;flex-direction:column;align-items:center;gap:8px;padding:24px}
+  .overall-label{font-size:22px;font-weight:600;color:#334155;letter-spacing:.2px}
+  .overall-grade{font-size:56px;line-height:1;font-weight:900;color:#0f172a}
+  .shot-box{min-height:200px;border:1.5px dashed #cbd5e1;border-radius:14px;background:linear-gradient(180deg,#fafcff,#f3f6fb);box-shadow:0 8px 24px rgba(0,0,0,0.06)}
+
+  /* Even chips row */
+  .chips{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:12px}
+  .chip{display:flex;align-items:center;justify-content:center;gap:12px;padding:16px 18px;background:var(--panel-2);border:1px solid var(--border);border-radius:14px;min-height:56px}
+  .chip .label{color:var(--muted);font-weight:600}
+  .chip .value{font-weight:900;font-size:18px;color:#0f172a}
+
+  /* Responsive tweaks */
+  @media (max-width:1024px){
+    .summary-grid{grid-template-columns:1fr}
+    .overall{min-height:160px}
+  }
+  @media (max-width:640px){
+    .chips{grid-template-columns:repeat(2,1fr)}
+    .title h1{font-size:36px}
+  }
+</style>
+
+
+<section class="perf-wrap">
+  <div class="card">
+    <h2>Performance</h2>
+
+    <div class="top-grid">
+      <!-- Score box (matches Summary sizing) -->
+      <div class="score-box">
+        <div class="score-inner">
+          <span class="score-label">Score</span>
+          <span class="score-value">A</span>
+        </div>
+      </div>
+
+      <div class="copy">
+        <h3 class="copy-title">Outstanding Traffic Value</h3>
+        <p class="copy-desc">Your website drives exceptional organic visibility and high commercial value. Strong keyword coverage and valuable rankings indicate market leadership and effective SEO strategy.</p>
+      </div>
+    </div>
+
+    <!-- Redesigned metrics -->
+    <div class="metrics-grid">
+      <!-- Top row -->
+      <div class="col-6">
+        
+  <div class="metric">
+    <div class="metric-inner">
+      <div class="metric-label">Estimated Traffic</div>
+      <div class="metric-value">388,752,961</div>
+    </div>
+  </div>
+
+      </div>
+      <div class="col-6">
+        
+  <div class="metric">
+    <div class="metric-inner">
+      <div class="metric-label">Traffic Value</div>
+      <div class="metric-value">$9,432,472,888</div>
+    </div>
+  </div>
+
+      </div>
+
+      <!-- Bottom row -->
+      <div class="col-4">
+        
+  <div class="metric">
+    <div class="metric-inner">
+      <div class="metric-label">Total Target Keywords</div>
+      <div class="metric-value">1,000</div>
+    </div>
+  </div>
+
+      </div>
+      <div class="col-4">
+        
+  <div class="metric">
+    <div class="metric-inner">
+      <div class="metric-label">Top 10 Target Keywords</div>
+      <div class="metric-value">995</div>
+    </div>
+  </div>
+
+      </div>
+      <div class="col-4">
+        
+  <div class="metric">
+    <div class="metric-inner">
+      <div class="metric-label">Top 11–50 Target Keywords</div>
+      <div class="metric-value">5</div>
+    </div>
+  </div>
+
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <h3>Top Opportunities</h3>
+      <table class="table">
+        <thead>
+          <tr><th>Keyword</th><th>Position</th><th>Volume</th><th>CPC</th></tr>
+        </thead>
+        <tbody>
+          
+  <tr>
+    <td>apple business manager</td>
+    <td><span class="badge">>50</span></td>
+    <td>46,000</td>
+    <td>$721</td>
+  </tr>
+
+  <tr>
+    <td>betty casino</td>
+    <td><span class="badge">>50</span></td>
+    <td>243,000</td>
+    <td>$653</td>
+  </tr>
+
+  <tr>
+    <td>apple credit card</td>
+    <td><span class="badge">>50</span></td>
+    <td>88,000</td>
+    <td>$329</td>
+  </tr>
+
+  <tr>
+    <td>crown coins casino</td>
+    <td><span class="badge">>50</span></td>
+    <td>531,000</td>
+    <td>$303</td>
+  </tr>
+
+  <tr>
+    <td>crown coin casino</td>
+    <td><span class="badge">>50</span></td>
+    <td>313,000</td>
+    <td>$303</td>
+  </tr>
+
+  <tr>
+    <td>apple card login</td>
+    <td><span class="badge">>50</span></td>
+    <td>54,000</td>
+    <td>$271</td>
+  </tr>
+
+  <tr>
+    <td>free vpn</td>
+    <td><span class="badge">>50</span></td>
+    <td>294,000</td>
+    <td>$239</td>
+  </tr>
+
+  <tr>
+    <td>iphone 17</td>
+    <td><span class="badge">>50</span></td>
+    <td>218,000</td>
+    <td>$239</td>
+  </tr>
+
+  <tr>
+    <td>놀쟈</td>
+    <td><span class="badge">>50</span></td>
+    <td>1,130,000</td>
+    <td>$222</td>
+  </tr>
+
+  <tr>
+    <td>polybuzz ai</td>
+    <td><span class="badge">>50</span></td>
+    <td>358,000</td>
+    <td>$221</td>
+  </tr>
+
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<style>
+  :root{
+    --bg:#ffffff; --panel:#ffffff; --panel-2:#f8fafc; --text:#0f172a; --muted:#64748b;
+    --border:#e5e7eb; --accent:#0F9D58; --shadow:0 12px 24px rgba(15,23,42,.06);
+    --radius:16px;
+  }
+
+  .perf-wrap{max-width:1200px;margin:0 auto;padding:20px;font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--text)}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .card h2{margin:0 0 16px 0;font-size:22px;letter-spacing:.3px}
+
+  /* Score + copy */
+  .top-grid{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:24px;align-items:stretch;margin-bottom:18px}
+  .score-box{
+    border:3px solid var(--accent);
+    border-radius:20px;
+    background:linear-gradient(135deg,rgba(15,157,88,.08),rgba(52,168,83,.08));
+    display:flex;align-items:center;justify-content:center;min-height:180px;
+  }
+  .score-inner{display:flex;flex-direction:column;align-items:center;gap:8px;padding:24px}
+  .score-label{font-size:22px;font-weight:600;color:#334155;letter-spacing:.2px}
+  .score-value{font-size:56px;line-height:1;font-weight:900;color:#0f172a}
+  .copy{padding:8px 4px}
+  .copy-title{margin:0 0 6px 0;font-size:18px;font-weight:700;color:#0f172a}
+  .copy-desc{margin:0;color:var(--muted);line-height:1.7}
+
+  /* === Redesigned Metrics ===
+     12-col grid ensures perfect spanning, with clear gutters. */
+  .metrics-grid{
+    display:grid;
+    grid-template-columns:repeat(12, minmax(0,1fr));
+    gap:18px;
+    margin-top:12px;
+  }
+  .metrics-grid .col-6{grid-column: span 6 / span 6}
+  .metrics-grid .col-4{grid-column: span 4 / span 4}
+
+  .metric{
+    background:#fff;                          /* true tile on white gutters */
+    border:1px solid var(--border);
+    border-radius:16px;
+    box-shadow:0 6px 16px rgba(15,23,42,.06);
+    overflow:hidden;                          /* keep radius crisp */
+  }
+  .metric-inner{padding:18px 22px;text-align:center}
+  .metric-label{color:#4b5563;font-weight:800;letter-spacing:.2px}
+  .metric-value{font-weight:900;font-size:22px;color:#0f172a;margin-top:6px}
+
+  /* Table with row & column gaps */
+  .table-wrap{margin-top:22px}
+  .table-wrap h3{margin:0 0 10px 0;font-size:18px}
+  .table{
+    width:100%;
+    border-collapse:separate;
+    border-spacing:8px 8px;
+  }
+  .table th{color:var(--muted);font-weight:600;text-align:left;padding:0 10px}
+  .table td{background:var(--panel-2);border:1px solid var(--border);padding:10px;border-radius:10px}
+  .badge{font-weight:700;padding:4px 8px;border-radius:8px;background:var(--panel);border:1px solid var(--border)}
+  .empty{color:var(--muted);text-align:center}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .top-grid{grid-template-columns:1fr}
+    .metrics-grid .col-6{grid-column:span 12 / span 12}
+    .metrics-grid .col-4{grid-column:span 6 / span 6}
+  }
+  @media (max-width:620px){
+    .metrics-grid{gap:14px}
+    .metrics-grid .col-4{grid-column:span 12 / span 12}
+  }
+</style>
+
+
+<section class="auth-wrap">
+  <div class="card">
+    <h2>Authority</h2>
+
+    <div class="top-grid">
+      <!-- Score box (matches Summary sizing) -->
+      <div class="score-box">
+        <div class="score-inner">
+          <span class="score-label">Score</span>
+          <span class="score-value">A</span>
+        </div>
+      </div>
+
+      <div class="copy">
+        <h3 class="copy-title">Amazing Authority</h3>
+        <p class="copy-desc">Your domain demonstrates exceptional credibility and trust in its niche. A high domain rating reflects extensive backlinks from authoritative sources, positioning your site as a recognized industry leader.</p>
+      </div>
+    </div>
+
+    <!-- Metrics (12-col grid) -->
+    <div class="metrics-grid">
+      <!-- Top row -->
+      <div class="col-6">
+        
+  <div class="metric">
+    <div class="metric-inner">
+      <div class="metric-label">Domain Rating</div>
+      <div class="metric-value">97</div>
+    </div>
+  </div>
+
+      </div>
+      <div class="col-6">
+        
+  <div class="metric">
+    <div class="metric-inner">
+      <div class="metric-label">Ahrefs Rank</div>
+      <div class="metric-value">#12</div>
+    </div>
+  </div>
+
+      </div>
+
+      <!-- Bottom row -->
+      <div class="col-6">
+        
+  <div class="metric">
+    <div class="metric-inner">
+      <div class="metric-label">Referring Domains (Live)</div>
+      <div class="metric-value">4,892,121</div>
+    </div>
+  </div>
+
+      </div>
+      <div class="col-6">
+        
+  <div class="metric">
+    <div class="metric-inner">
+      <div class="metric-label">Total Backlinks (Live)</div>
+      <div class="metric-value">8,179,512,967</div>
+    </div>
+  </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  :root{
+    --bg:#ffffff; --panel:#ffffff; --panel-2:#f8fafc; --text:#0f172a; --muted:#64748b;
+    --border:#e5e7eb; --accent:#0F9D58; --shadow:0 12px 24px rgba(15,23,42,.06);
+    --radius:16px;
+  }
+
+  .auth-wrap{max-width:1200px;margin:0 auto;padding:20px;font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--text)}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .card h2{margin:0 0 16px 0;font-size:22px;letter-spacing:.3px}
+
+  /* Score + copy (same as other sections) */
+  .top-grid{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:24px;align-items:stretch;margin-bottom:18px}
+  .score-box{
+    border:3px solid var(--accent);
+    border-radius:20px;
+    background:linear-gradient(135deg,rgba(15,157,88,.08),rgba(52,168,83,.08));
+    display:flex;align-items:center;justify-content:center;min-height:180px;
+  }
+  .score-inner{display:flex;flex-direction:column;align-items:center;gap:8px;padding:24px}
+  .score-label{font-size:22px;font-weight:600;color:#334155;letter-spacing:.2px}
+  .score-value{font-size:56px;line-height:1;font-weight:900;color:#0f172a}
+  .copy{padding:8px 4px}
+  .copy-title{margin:0 0 6px 0;font-size:18px;font-weight:700;color:#0f172a}
+  .copy-desc{margin:0;color:var(--muted);line-height:1.7}
+
+  /* 12-col metrics grid with strong gutters */
+  .metrics-grid{
+    display:grid;
+    grid-template-columns:repeat(12, minmax(0,1fr));
+    gap:18px;
+    margin-top:12px;
+  }
+  .metrics-grid .col-6{grid-column: span 6 / span 6}
+
+  .metric{
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:16px;
+    box-shadow:0 6px 16px rgba(15,23,42,.06);
+    overflow:hidden;
+  }
+  .metric-inner{padding:18px 22px;text-align:center}
+  .metric-label{color:#4b5563;font-weight:800;letter-spacing:.2px}
+  .metric-value{font-weight:900;font-size:22px;color:#0f172a;margin-top:6px}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .top-grid{grid-template-columns:1fr}
+    .metrics-grid .col-6{grid-column:span 12 / span 12}
+  }
+</style>
+
+
+<section class="local-wrap">
+  <div class="card">
+    <h2>Local SEO</h2>
+
+    <div class="top-grid">
+      <div class="score-box">
+        <div class="score-inner">
+          <span class="score-label">Score</span>
+          <span class="score-value">B</span>
+        </div>
+      </div>
+
+      <div class="copy">
+        <h3 class="copy-title">Very Strong Local Presence</h3>
+        <p class="copy-desc">Apple retail store selling iPhones, iPads & more in sleekly designed spaces.</p>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="table">
+        <colgroup>
+          <col style="width:40%">
+          <col style="width:45%">
+          <col style="width:15%">
+        </colgroup>
+        <thead>
+          <tr><th>Technical Factor</th><th>Details</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+    <tr>
+      <td class="k">Business Name</td>
+      <td class="v">Apple Union Square</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Address</td>
+      <td class="v">300 Post St, San Francisco, CA 94108</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Phone</td>
+      <td class="v">+1415-486-4800</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Website</td>
+      <td class="v">https://www.apple.com/retail/unionsquare?cid=aos-us-seo-maps</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">GBP Identified</td>
+      <td class="v">✅</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">GBP Completeness</td>
+      <td class="v">100</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Primary Category</td>
+      <td class="v">Electronics store</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Additional Categories</td>
+      <td class="v">Computer repair service, Mobile phone repair shop</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Hours (Mon-Fri)</td>
+      <td class="v">Mon: 10:00–20:00 | Tue: 10:00–20:00 | Wed: 10:00–20:00 | Thu: 10:00–20:00 | Fri: 10:00–20:00</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Special Hours Present</td>
+      <td class="v">—</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Holiday / Special Hours</td>
+      <td class="v">—</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Service Area</td>
+      <td class="v">Union Square</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Attributes</td>
+      <td class="v">service_options: delivery, in store shopping, onsite services | accessibility: wheelchair accessible entrance | offerings: service repair | amenities: wi fi | planning: quick visit | recycling: recycling electronics | payments: credit card, debit card, mobile nfc</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Listing Freshness (Days)</td>
+      <td class="v">0</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Google Reviews</td>
+      <td class="v">4.2★ (4,456)</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Review Velocity (Last 30 Days)</td>
+      <td class="v">20% (2/10)</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Owner Response Rate (%)</td>
+      <td class="v">0% (0/10)</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Owner Response Rate</td>
+      <td class="v">0% (0/10)</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Avg Owner Response Time (hrs)</td>
+      <td class="v">—</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Top Review Keywords</td>
+      <td class="v">architecture, glass, iphone, genius bar, tourist, apple watch, apple care, airpods, android, apple vision pro</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Q&A Count</td>
+      <td class="v">252</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Q&A Answer Rate (%)</td>
+      <td class="v">66.7% (20/30)</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Avg Response Time (hrs)</td>
+      <td class="v">1385.7</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Local Pack Presence</td>
+      <td class="v">❌</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Local Pack Rank</td>
+      <td class="v">1</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Map Listings (City)</td>
+      <td class="v">San Francisco</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Competitor Set (Top 3)</td>
+      <td class="v">Best Buy (4.1⭐), iStore (2⭐), Unlock iPhone - Machours.com</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Category Saturation (City)</td>
+      <td class="v">1</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Competitor Avg Rating</td>
+      <td class="v">3.47</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Competitor Avg Review</td>
+      <td class="v">9358.67</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Local Business Schema Present</td>
+      <td class="v">❌</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Address & Phone on Site</td>
+      <td class="v">✅</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">NAP Consistency</td>
+      <td class="v">❌</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Embedded Map Found</td>
+      <td class="v">❌</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Location Pages Found</td>
+      <td class="v">0</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Photos</td>
+      <td class="v">5,840 • Freshness 18d</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Photo Freshness (Days)</td>
+      <td class="v">18</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Duplicate Listings Found</td>
+      <td class="v">—</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Inconsistent NAP Signals</td>
+      <td class="v">Phones: 135 • Addresses: 0 • Phone samples: 0013525843095031156, 6637133580705012</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Star Distribution</td>
+      <td class="v">1⭐:412 | 2⭐:149 | 3⭐:327 | 4⭐:893 | 5⭐:2675</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Local Pack Fields Captured</td>
+      <td class="v">Address, Phone, Hours, Rating</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">SSL Enabled</td>
+      <td class="v">✅</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Core Web Vitals Pass</td>
+      <td class="v">✅</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Last Crawled Date</td>
+      <td class="v">2025-10-23 11:34:13 +00:00</td>
+      <td class="status ok">✓</td>
+    </tr>
+  </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<style>
+  :root{
+    --bg:#ffffff; --panel:#ffffff; --panel-2:#f8fafc; --text:#0f172a; --muted:#64748b;
+    --border:#e5e7eb; --accent:#0F9D58; --shadow:0 12px 24px rgba(15,23,42,.06);
+    --radius:16px;
+  }
+
+  /* Same shell & type as other sections */
+  .local-wrap{max-width:1200px;margin:0 auto;padding:20px;font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--text)}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .card h2{margin:0 0 16px 0;font-size:22px;letter-spacing:.3px}
+
+  .top-grid{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:24px;align-items:stretch;margin-bottom:18px}
+  .score-box{border:3px solid var(--accent);border-radius:20px;background:linear-gradient(135deg,rgba(15,157,88,.08),rgba(52,168,83,.08));display:flex;align-items:center;justify-content:center;min-height:180px}
+  .score-inner{display:flex;flex-direction:column;align-items:center;gap:8px;padding:24px}
+  .score-label{font-size:22px;font-weight:600;color:#334155;letter-spacing:.2px}
+  .score-value{font-size:56px;line-height:1;font-weight:900;color:#0f172a}
+  .copy{padding:8px 4px}
+  .copy-title{margin:0 0 6px 0;font-size:18px;font-weight:700;color:#0f172a}
+  .copy-desc{margin:0;color:var(--muted);line-height:1.7}
+
+  /* Table: fixed layout + explicit column widths to match Technical */
+  .table-wrap{margin-top:12px}
+  .table{
+    width:100%;
+    table-layout:fixed;
+    border-collapse:separate;
+    border-spacing:8px 8px;  /* row & column gaps */
+    font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+  }
+  .table th{
+    color:var(--muted);
+    font-weight:800;
+    text-align:left;
+    padding:0 10px;
+    letter-spacing:.2px;
+  }
+  .table td{
+    background:var(--panel-2);
+    border:1px solid var(--border);
+    padding:10px 12px;
+    border-radius:10px;
+    vertical-align:top;
+    font-weight:500;
+    overflow-wrap:anywhere;
+  }
+  .k{font-weight:700; color:#0f172a}
+  .v{color:#0f172a}
+  .status{font-weight:900;text-align:center}
+  .status.ok{color:#16a34a}
+  .status.bad{color:#ef4444}
+
+  @media (max-width:1024px){ .top-grid{grid-template-columns:1fr} }
+</style>
+
+
+<section class="tech-wrap">
+  <div class="card">
+    <h2>Technical</h2>
+
+    <div class="top-grid">
+      <div class="score-box">
+        <div class="score-inner">
+          <span class="score-label">Score</span>
+          <span class="score-value">C</span>
+        </div>
+      </div>
+
+      <div class="copy">
+        <h3 class="copy-title">Moderate Technical Foundation</h3>
+        <p class="copy-desc">The site meets basic technical SEO standards but struggles with speed, mobile usability, and Core Web Vitals. While HTTPS security, valid structured data, and no broken links are positive aspects, missing viewport meta, lack of image optimization, render-blocking resources, and failing Core Web Vitals indicate a need for performance tuning and complexity reduction.</p>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="table">
+        <colgroup>
+          <col style="width:40%">
+          <col style="width:45%">
+          <col style="width:15%">
+        </colgroup>
+        <thead>
+          <tr><th>Technical Factor</th><th>Details</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+    <tr>
+      <td class="k">URL</td>
+      <td class="v">https://www.apple.com/retail/unionsquare/</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">HTTP Status</td>
+      <td class="v">200</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Title Tag</td>
+      <td class="v">Union Square - Apple Store - Apple</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Meta Description</td>
+      <td class="v">Apple Store Union Square store hours, contact information, and weekly calendar of events.</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Canonical Tag</td>
+      <td class="v">https://www.apple.com/retail/unionsquare/</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Schema Type</td>
+      <td class="v">—</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Redirect Chain</td>
+      <td class="v">—</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Robots Indexable</td>
+      <td class="v">true</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Noindex Tag</td>
+      <td class="v">false</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">HTTPS</td>
+      <td class="v">true</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">SSL Enabled</td>
+      <td class="v">true</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Mixed Content</td>
+      <td class="v">false</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">AMP Valid</td>
+      <td class="v">true</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Load Time</td>
+      <td class="v">1.50 s</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Largest Contentful Paint</td>
+      <td class="v">0 ms</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Core Web Vitals Pass</td>
+      <td class="v">false</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Viewport Meta</td>
+      <td class="v">false</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Render-Blocking Resources</td>
+      <td class="v">7</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Image Optimization Score</td>
+      <td class="v">0</td>
+      <td class="status bad">✗</td>
+    </tr>
+  
+    <tr>
+      <td class="k">H1 Present</td>
+      <td class="v">true</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Multiple H1s</td>
+      <td class="v">false</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Duplicate Content</td>
+      <td class="v">false</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Missing Description</td>
+      <td class="v">false</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Missing Alt Text</td>
+      <td class="v">0</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Page Size</td>
+      <td class="v">343.3 KB</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Word Count</td>
+      <td class="v">6,080</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Internal Links</td>
+      <td class="v">80</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">External Links</td>
+      <td class="v">12</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Broken Links</td>
+      <td class="v">0</td>
+      <td class="status ok">✓</td>
+    </tr>
+  
+    <tr>
+      <td class="k">Last Crawl Date</td>
+      <td class="v">2025-10-23 11:10:08 +00:00</td>
+      <td class="status ok">✓</td>
+    </tr>
+  </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<style>
+  :root{
+    --bg:#ffffff; --panel:#ffffff; --panel-2:#f8fafc; --text:#0f172a; --muted:#64748b;
+    --border:#e5e7eb; --accent:#0F9D58; --shadow:0 12px 24px rgba(15,23,42,.06);
+    --radius:16px;
+  }
+
+  /* same typography & shell as other sections */
+  .tech-wrap{max-width:1200px;margin:0 auto;padding:20px;font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--text)}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .card h2{margin:0 0 16px 0;font-size:22px;letter-spacing:.3px}
+
+  .top-grid{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:24px;align-items:stretch;margin-bottom:18px}
+  .score-box{border:3px solid var(--accent);border-radius:20px;background:linear-gradient(135deg,rgba(15,157,88,.08),rgba(52,168,83,.08));display:flex;align-items:center;justify-content:center;min-height:180px}
+  .score-inner{display:flex;flex-direction:column;align-items:center;gap:8px;padding:24px}
+  .score-label{font-size:22px;font-weight:600;color:#334155;letter-spacing:.2px}
+  .score-value{font-size:56px;line-height:1;font-weight:900;color:#0f172a}
+  .copy{padding:8px 4px}
+  .copy-title{margin:0 0 6px 0;font-size:18px;font-weight:700;color:#0f172a}
+  .copy-desc{margin:0;color:var(--muted);line-height:1.7}
+
+  /* Table with fixed column widths to match Local SEO */
+  .table-wrap{margin-top:12px}
+  .table{
+    width:100%;
+    table-layout:fixed;
+    border-collapse:separate;
+    border-spacing:8px 8px; /* gaps per column & row */
+    font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+  }
+  .table th{
+    color:var(--muted);
+    font-weight:800;
+    text-align:left;
+    padding:0 10px;
+    letter-spacing:.2px;
+  }
+  .table td{
+    background:var(--panel-2);
+    border:1px solid var(--border);
+    padding:10px 12px;
+    border-radius:10px;
+    vertical-align:top;
+    font-weight:500;
+    overflow-wrap:anywhere;
+  }
+  .k{font-weight:700; color:#0f172a}
+  .v{color:#0f172a}
+  .status{font-weight:900;text-align:center}
+  .status.ok{color:#16a34a}
+  .status.bad{color:#ef4444}
+
+  @media (max-width:1024px){ .top-grid{grid-template-columns:1fr} }
+</style>
